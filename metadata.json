@@ -1,0 +1,6 @@
+{
+  "name": "NeetCode Helper",
+  "description": "A professional Codex skill and interactive Bento Grid visualization dashboard for solving NeetCode and LeetCode style coding interview questions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
